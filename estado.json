@@ -1,15 +1,5 @@
 {
   "directos": {
-    "soyfelipez360": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/soyfelipez360-profile_image-75a6427850e34957-300x300.jpeg",
-      "inicio": "2026-11-30T09:49:18Z",
-      "juego": "Minecraft",
-      "login": "soyfelipez360",
-      "mensaje": "1576898637085020171",
-      "stream": "316306227539",
-      "titulo": "Esto sí es EliteCraft 4 | construyendo cosas bonitas en lo que se derrumba lo más bonito, mi país"
-    },
     "suwie": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/856e7365-ed54-4f26-ac7e-ef78fa71f258-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1576898646895763618",
-  "panel_huella": "En directo ahora · 2**[Suwie](https://twitch.tv/suwie)** · ROBANDOME 2 VIEWERS DE ELITE | #EliteCraft4 | !redes !dis… · <t:1796030879:R>\n**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es EliteCraft 4 | construyendo cosas bonitas en l… · <t:1796032158:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Suwie](https://twitch.tv/suwie)** · ROBANDOME 2 VIEWERS DE ELITE | #EliteCraft4 | !redes !dis… · <t:1796030879:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-11-30T09:29:55Z"
 }
