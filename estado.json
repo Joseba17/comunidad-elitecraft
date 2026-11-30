@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1576898646895763618",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "elvirayuki": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9fe06b37-edd7-4980-806f-e4efb7328fd3-profile_image-300x300.png",
+      "inicio": "2026-11-30T12:49:22Z",
+      "juego": "Just Chatting",
+      "login": "elvirayuki",
+      "mensaje": "1576943709394702478",
+      "stream": "318464640354",
+      "titulo": "Mi PRIMERA VEZ en MINECRAFT - EliteCraft 4"
+    }
+  },
+  "panel": "1576943712737689692",
+  "panel_huella": "En directo ahora · 1**[ElviraYuki](https://twitch.tv/elvirayuki)** · Mi PRIMERA VEZ en MINECRAFT - EliteCraft 4 · <t:1796042962:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-11-30T09:29:55Z"
 }
