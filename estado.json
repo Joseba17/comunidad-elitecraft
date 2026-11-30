@@ -1,17 +1,6 @@
 {
-  "directos": {
-    "esvandal": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe9209d-9b32-4465-b735-4443764827e4-profile_image-300x300.png",
-      "inicio": "2026-11-30T01:08:36Z",
-      "juego": "Minecraft",
-      "login": "esvandal",
-      "mensaje": "1576767431609942077",
-      "stream": "318521317604",
-      "titulo": "DINAMICA DE MINECRAFT!!!!!!!!!!!!!!"
-    }
-  },
+  "directos": {},
   "panel": "1576770663455260705",
-  "panel_huella": "En directo ahora · 1**[EsVandal](https://twitch.tv/esvandal)** · DINAMICA DE MINECRAFT!!!!!!!!!!!!!! · <t:1796000916:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-11-29T20:33:07Z"
 }
