@@ -1,15 +1,5 @@
 {
   "directos": {
-    "marinaifx": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/a08b051b-7807-4d8f-aa72-3088ddae2b82-profile_image-300x300.png",
-      "inicio": "2026-11-30T20:18:41Z",
-      "juego": "Just Chatting",
-      "login": "marinaifx",
-      "mensaje": "1577068768587288692",
-      "stream": "318528141540",
-      "titulo": "MATAMOS AL DRAGON 🔴 MINECRAFT HARDCORE 🔴 ANDER = INCARREABLE"
-    },
     "shadoune666": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2b4e3fa-f82b-4d1b-9731-1b48c1bc59ec-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1577160542248902658",
-  "panel_huella": "En directo ahora · 2**[MarinaIFX](https://twitch.tv/marinaifx)** · MATAMOS AL DRAGON 🔴 MINECRAFT HARDCORE 🔴 ANDER = INCARREABLE · <t:1796069921:R>\n**[Shadoune666](https://twitch.tv/shadoune666)** · Elitecraft: Me preparo para el evento del Dragon mañana · <t:1796094759:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Shadoune666](https://twitch.tv/shadoune666)** · Elitecraft: Me preparo para el evento del Dragon mañana · <t:1796094759:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-11-30T21:43:36Z"
 }
