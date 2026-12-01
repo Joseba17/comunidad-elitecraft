@@ -1,5 +1,15 @@
 {
   "directos": {
+    "skain": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4c31d46-9ee9-4ac6-82af-3b47befb1693-profile_image-300x300.png",
+      "inicio": "2026-12-01T11:53:04Z",
+      "juego": "Just Chatting",
+      "login": "skain",
+      "mensaje": "1577292191561416738",
+      "stream": "318533064291",
+      "titulo": "[335/365]🔴CHARLANDO CON ALVARO🔴LUEGO ELITECRAFT🔴"
+    },
     "soyfelipez360": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/soyfelipez360-profile_image-75a6427850e34957-300x300.jpeg",
@@ -11,7 +21,7 @@
       "titulo": "Esto sí es EliteCraft 4 | esta tarde hay engrudo importante"
     }
   },
-  "panel": "1577253620716666912",
-  "panel_huella": "En directo ahora · 1**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es EliteCraft 4 | esta tarde hay engrudo importante · <t:1796116926:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1577292197739372656",
+  "panel_huella": "En directo ahora · 2**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es EliteCraft 4 | esta tarde hay engrudo importante · <t:1796116926:R>\n**[Skain](https://twitch.tv/skain)** · [335/365]🔴CHARLANDO CON ALVARO🔴LUEGO ELITECRAFT🔴 · <t:1796125984:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-01T09:22:45Z"
 }
