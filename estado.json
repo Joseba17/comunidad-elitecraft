@@ -1,15 +1,5 @@
 {
   "directos": {
-    "bobicraftmc": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/6bc52440-0515-49e4-931d-97faab9c9336-profile_image-300x300.png",
-      "inicio": "2026-12-01T23:09:03Z",
-      "juego": "Minecraft Dungeons II",
-      "login": "bobicraftmc",
-      "mensaje": "1577462140967714898",
-      "stream": "322559332442",
-      "titulo": "🔴MC Dungeons 2: DLC “The Humblers Awaken”"
-    },
     "silithur": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/c17b93f8-a37b-4f40-98c0-aac841c1e414-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1577462146671972534",
-  "panel_huella": "En directo ahora · 2**[Silithur](https://twitch.tv/silithur)** · HE VUELTO - TENEMOS DRAGONA EN ELITECRAFT - VARIEDAD TAMBIEN · <t:1796142767:R>\n**[Bobicraft](https://twitch.tv/bobicraftmc)** · 🔴MC Dungeons 2: DLC “The Humblers Awaken” · <t:1796166543:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Silithur](https://twitch.tv/silithur)** · HE VUELTO - TENEMOS DRAGONA EN ELITECRAFT - VARIEDAD TAMBIEN · <t:1796142767:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-01T23:11:22Z"
 }
