@@ -1,15 +1,5 @@
 {
   "directos": {
-    "conterstine": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
-      "inicio": "2026-12-03T02:32:29Z",
-      "juego": "Minecraft",
-      "login": "conterstine",
-      "mensaje": "1577875357913186305",
-      "stream": "320129333207",
-      "titulo": "GRANJITAS CON RUSBI"
-    },
     "nuvia_ouo": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/346afd36-7213-45cd-9f54-80fff49bd6a8-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1577881850964217917",
-  "panel_huella": "En directo ahora · 2**[Conterstine](https://twitch.tv/conterstine)** · GRANJITAS CON RUSBI · <t:1796265149:R>\n**[Nuvia](https://twitch.tv/nuvia_ouo)** · stream super temprano wow! y gracias a STING · <t:1796266705:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Nuvia](https://twitch.tv/nuvia_ouo)** · stream super temprano wow! y gracias a STING · <t:1796266705:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-03T00:18:42Z"
 }
