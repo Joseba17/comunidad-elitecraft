@@ -1,15 +1,5 @@
 {
   "directos": {
-    "mery_soldier": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/adf875df-d256-4170-941c-d426c3b4e29f-profile_image-300x300.png",
-      "inicio": "2026-12-02T17:15:11Z",
-      "juego": "League of Legends",
-      "login": "mery_soldier",
-      "mensaje": "1577735295359787142",
-      "stream": "318543961956",
-      "titulo": "un día más en Elitecraft4 <3 NO TENGO TETAS PERO SOY MAJA - Nuevo !short de Elitecraft4"
-    },
     "tvander": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/3fc51e82-f0f2-4d4c-aaad-73dc13157c32-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1577841484323881121",
-  "panel_huella": "En directo ahora · 2**[MerySoldier](https://twitch.tv/mery_soldier)** · un día más en Elitecraft4 <3 NO TENGO TETAS PERO SOY MAJA… · <t:1796231711:R>\n**[Ander](https://twitch.tv/tvander)** · 😎 ratilo elitecrafter · <t:1796251098:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Ander](https://twitch.tv/tvander)** · 😎 ratilo elitecrafter · <t:1796251098:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-03T00:18:42Z"
 }
