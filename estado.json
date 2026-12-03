@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1577968599430078618",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "paracetamor": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/7e9a5a98-c17e-4d6b-8034-7a4e0d612721-profile_image-300x300.png",
+      "inicio": "2026-12-03T12:40:33Z",
+      "juego": "Just Chatting",
+      "login": "paracetamor",
+      "mensaje": "1578028931087597629",
+      "stream": "318551849827",
+      "titulo": "Charlita, unboxing y Elitecraft 4 low cortisol - tu pov chill de confianza ⭐"
+    }
+  },
+  "panel": "1578028933935271947",
+  "panel_huella": "En directo ahora · 1**[Paracetamor](https://twitch.tv/paracetamor)** · Charlita, unboxing y Elitecraft 4 low cortisol - tu pov c… · <t:1796301633:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-03T08:43:50Z"
 }
