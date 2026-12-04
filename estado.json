@@ -1,7 +1,7 @@
 {
   "directos": {
     "girlofnox": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/e191ebd5-15d2-4a13-b6fc-4667ab307965-profile_image-300x300.png",
       "inicio": "2026-12-03T18:39:17Z",
       "juego": "How They Built the Pyramids",
@@ -20,21 +20,11 @@
       "stream": "321428793054",
       "titulo": "Ep. 12 de EliteCraft 4 - Dia chill ordenando cofres"
     },
-    "marinaifx": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/a08b051b-7807-4d8f-aa72-3088ddae2b82-profile_image-300x300.png",
-      "inicio": "2026-12-03T19:58:29Z",
-      "juego": "Minecraft",
-      "login": "marinaifx",
-      "mensaje": "1578139120671268957",
-      "stream": "318555982563",
-      "titulo": "ELITECRAFT 4🔴"
-    },
     "vickypalami": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/fd9bf69a-913f-4040-927e-cbdb21f40bd2-profile_image-300x300.png",
       "inicio": "2026-12-03T18:54:45Z",
-      "juego": "How They Built the Pyramids",
+      "juego": "Minecraft",
       "login": "vickypalami",
       "mensaje": "1578122990091116688",
       "stream": "321496065628",
@@ -42,6 +32,6 @@
     }
   },
   "panel": "1578169239490007212",
-  "panel_huella": "En directo ahora · 4**[GirlOfNox](https://twitch.tv/girlofnox)** · DE CUBITOS A PIRÁMIDES CHAMBEANDO EN EGIPTO 💀 · <t:1796323157:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · EVENTO DE CONSTRUCCION LOSER POV Y DESPUES ELITECRAFT · <t:1796324085:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Ep. 12 de EliteCraft 4 - Dia chill ordenando cofres · <t:1796327650:R>\n**[MarinaIFX](https://twitch.tv/marinaifx)** · ELITECRAFT 4🔴 · <t:1796327909:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 3**[GirlOfNox](https://twitch.tv/girlofnox)** · DE CUBITOS A PIRÁMIDES CHAMBEANDO EN EGIPTO 💀 · <t:1796323157:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · EVENTO DE CONSTRUCCION LOSER POV Y DESPUES ELITECRAFT · <t:1796324085:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Ep. 12 de EliteCraft 4 - Dia chill ordenando cofres · <t:1796327650:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-03T20:59:50Z"
 }
