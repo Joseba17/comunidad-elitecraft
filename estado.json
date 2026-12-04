@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1578334274426503269",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "xxxthefocusxxx": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9383a74a-49d2-4523-832c-415a9fa47408-profile_image-300x300.png",
+      "inicio": "2026-12-04T13:03:51Z",
+      "juego": "Minecraft",
+      "login": "xxxthefocusxxx",
+      "mensaje": "1578396931363709080",
+      "stream": "318502520418",
+      "titulo": "Elitecraft4 | Día #23"
+    }
+  },
+  "panel": "1578396941082038333",
+  "panel_huella": "En directo ahora · 1**[xTheFocuSx](https://twitch.tv/xxxthefocusxxx)** · Elitecraft4 | Día #23 · <t:1796389431:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-04T08:56:53Z"
 }
