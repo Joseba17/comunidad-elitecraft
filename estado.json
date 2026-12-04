@@ -1,17 +1,6 @@
 {
-  "directos": {
-    "conterstine": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
-      "inicio": "2026-12-04T02:00:28Z",
-      "juego": "Minecraft",
-      "login": "conterstine",
-      "mensaje": "1578230017983512702",
-      "stream": "318780500696",
-      "titulo": "GRANJITAS CON RUSBI"
-    }
-  },
+  "directos": {},
   "panel": "1578230022844579941",
-  "panel_huella": "En directo ahora · 1**[Conterstine](https://twitch.tv/conterstine)** · GRANJITAS CON RUSBI · <t:1796349628:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-03T20:59:50Z"
 }
