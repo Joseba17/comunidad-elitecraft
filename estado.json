@@ -1,7 +1,7 @@
 {
   "directos": {
     "paracetamor": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/7e9a5a98-c17e-4d6b-8034-7a4e0d612721-profile_image-300x300.png",
       "inicio": "2026-12-05T12:17:16Z",
       "juego": "Minecraft",
@@ -20,6 +20,16 @@
       "stream": "318571724644",
       "titulo": "🌱 ELITECRAFT 4 #18🌱💗|| !redes !yt !prozis"
     },
+    "soyfelipez360": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/soyfelipez360-profile_image-75a6427850e34957-300x300.jpeg",
+      "inicio": "2026-12-05T17:16:24Z",
+      "juego": "Minecraft",
+      "login": "soyfelipez360",
+      "mensaje": "1578822619371675771",
+      "stream": "316279165905",
+      "titulo": "Esto sí es EliteCraft 4 | va tocando almacenar"
+    },
     "sramilcar": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/83738992-1ea1-4f40-83d3-4795e2d2ad15-profile_image-300x300.png",
@@ -31,7 +41,7 @@
       "titulo": "EXTENSIBLE DIA 24.............."
     }
   },
-  "panel": "1578816157237121256",
-  "panel_huella": "En directo ahora · 3**[Paracetamor](https://twitch.tv/paracetamor)** · Elitecraft 4 low cortisol - tu pov chill de confianza ⭐ · <t:1796473036:R>\n**[Rawita](https://twitch.tv/rawita_)** · 🌱 ELITECRAFT 4 #18🌱💗|| !redes !yt !prozis · <t:1796486996:R>\n**[SrAmilcar](https://twitch.tv/sramilcar)** · EXTENSIBLE DIA 24.............. · <t:1796488310:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1578822622349627530",
+  "panel_huella": "En directo ahora · 4**[Paracetamor](https://twitch.tv/paracetamor)** · Elitecraft 4 low cortisol - tu pov chill de confianza ⭐ · <t:1796473036:R>\n**[Rawita](https://twitch.tv/rawita_)** · 🌱 ELITECRAFT 4 #18🌱💗|| !redes !yt !prozis · <t:1796486996:R>\n**[SrAmilcar](https://twitch.tv/sramilcar)** · EXTENSIBLE DIA 24.............. · <t:1796488310:R>\n**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es EliteCraft 4 | va tocando almacenar · <t:1796490984:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-05T13:15:52Z"
 }
