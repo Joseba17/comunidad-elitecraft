@@ -1,15 +1,5 @@
 {
   "directos": {
-    "conterstine": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
-      "inicio": "2026-12-06T00:11:28Z",
-      "juego": "Minecraft",
-      "login": "conterstine",
-      "mensaje": "1578927420914794708",
-      "stream": "320164565207",
-      "titulo": "APLANAMOS EN ELITECRAFT"
-    },
     "sramilcar": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/83738992-1ea1-4f40-83d3-4795e2d2ad15-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1578927424169844857",
-  "panel_huella": "En directo ahora · 2**[SrAmilcar](https://twitch.tv/sramilcar)** · EXTENSIBLE DIA 24.............. · <t:1796511328:R>\n**[Conterstine](https://twitch.tv/conterstine)** · APLANAMOS EN ELITECRAFT · <t:1796515888:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[SrAmilcar](https://twitch.tv/sramilcar)** · EXTENSIBLE DIA 24.............. · <t:1796511328:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-05T19:21:08Z"
 }
