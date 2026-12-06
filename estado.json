@@ -1,5 +1,15 @@
 {
   "directos": {
+    "marta": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/f60bdabf-b311-4565-95e5-8829e5fba986-profile_image-300x300.png",
+      "inicio": "2026-12-06T15:12:32Z",
+      "juego": "Minecraft",
+      "login": "marta",
+      "mensaje": "1579154018129674343",
+      "stream": "318525487714",
+      "titulo": "ELITECRAFT 4 #20 hoy decoramos!"
+    },
     "paracetamor": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/7e9a5a98-c17e-4d6b-8034-7a4e0d612721-profile_image-300x300.png",
@@ -9,6 +19,16 @@
       "mensaje": "1579114581366804481",
       "stream": "318523987426",
       "titulo": "Charlita y Elitecraft 4 low cortisol - tu pov chill de confianza ⭐"
+    },
+    "rawita_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7890ec2-f14e-494d-a9e1-3bf1caf68732-profile_image-300x300.png",
+      "inicio": "2026-12-06T15:13:17Z",
+      "juego": "Just Chatting",
+      "login": "rawita_",
+      "mensaje": "1579154020633944276",
+      "stream": "318582492004",
+      "titulo": "🌱 ELITECRAFT 4 #19🌱💗|| !redes !yt !prozis"
     },
     "xxxthefocusxxx": {
       "fallos": 0,
@@ -21,7 +41,7 @@
       "titulo": "Elitecraft4 | Día #25"
     }
   },
-  "panel": "1579123439858356325",
-  "panel_huella": "En directo ahora · 2**[Paracetamor](https://twitch.tv/paracetamor)** · Charlita y Elitecraft 4 low cortisol - tu pov chill de co… · <t:1796560522:R>\n**[xTheFocuSx](https://twitch.tv/xxxthefocusxxx)** · Elitecraft4 | Día #25 · <t:1796562709:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1579154027860467833",
+  "panel_huella": "En directo ahora · 4**[Paracetamor](https://twitch.tv/paracetamor)** · Charlita y Elitecraft 4 low cortisol - tu pov chill de co… · <t:1796560522:R>\n**[xTheFocuSx](https://twitch.tv/xxxthefocusxxx)** · Elitecraft4 | Día #25 · <t:1796562709:R>\n**[Marta](https://twitch.tv/marta)** · ELITECRAFT 4 #20 hoy decoramos! · <t:1796569952:R>\n**[Rawita](https://twitch.tv/rawita_)** · 🌱 ELITECRAFT 4 #19🌱💗|| !redes !yt !prozis · <t:1796569997:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-06T12:37:32Z"
 }
