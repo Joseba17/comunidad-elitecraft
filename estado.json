@@ -1,15 +1,5 @@
 {
   "directos": {
-    "marinaifx": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/a08b051b-7807-4d8f-aa72-3088ddae2b82-profile_image-300x300.png",
-      "inicio": "2026-12-07T19:41:43Z",
-      "juego": "Just Chatting",
-      "login": "marinaifx",
-      "mensaje": "1579627408468746311",
-      "stream": "318594302180",
-      "titulo": "🚨ELITECRAFTER YAPPEA Y JUEGA MINECRAFT🚨"
-    },
     "mery_soldier": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/adf875df-d256-4170-941c-d426c3b4e29f-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1579627412826620116",
-  "panel_huella": "En directo ahora · 2**[MerySoldier](https://twitch.tv/mery_soldier)** · un día más en Elitecraft4 <3 NO TENGO TETAS PERO SOY MAJA… · <t:1796662554:R>\n**[MarinaIFX](https://twitch.tv/marinaifx)** · 🚨ELITECRAFTER YAPPEA Y JUEGA MINECRAFT🚨 · <t:1796672503:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[MerySoldier](https://twitch.tv/mery_soldier)** · un día más en Elitecraft4 <3 NO TENGO TETAS PERO SOY MAJA… · <t:1796662554:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-07T22:35:22Z"
 }
