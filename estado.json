@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1579985030296637492",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-08T17:08:29Z"
+  "directos": {
+    "zeling": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7491b53-a7fd-4fad-9940-97eaa3d7410f-profile_image-300x300.png",
+      "inicio": "2026-12-09T09:20:24Z",
+      "juego": "Just Chatting",
+      "login": "zeling",
+      "mensaje": "1580152938989363232",
+      "stream": "318609461475",
+      "titulo": "🩷🎄VARIEDAD EXTREMA🩷🎄 PONEMOS ARBOL DE NAVIDAD 🩷UN POCO DE ELITECRAFT🩷🎄Y ESTA NOCHE MI PRIMERA RAID DE WOW🎄🩷 DOBLE DIRECTO LARGO🩷"
+    }
+  },
+  "panel": "1580152942604853269",
+  "panel_huella": "En directo ahora · 1**[Zeling](https://twitch.tv/zeling)** · 🩷🎄VARIEDAD EXTREMA🩷🎄 PONEMOS ARBOL DE NAVIDAD 🩷UN POCO DE… · <t:1796808024:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-09T09:23:38Z"
 }
