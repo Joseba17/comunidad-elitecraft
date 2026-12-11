@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1580889512333148212",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "skain": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4c31d46-9ee9-4ac6-82af-3b47befb1693-profile_image-300x300.png",
+      "inicio": "2026-12-11T14:26:29Z",
+      "juego": "Just Chatting",
+      "login": "skain",
+      "mensaje": "1580954695059509310",
+      "stream": "318573054946",
+      "titulo": "[345/365]🔴SHORT STREAM🔴HACEMOS LOS DAILYS🔴UN POQUITO DE ELITECRAFT🔴VIDEO DE YT SUBIDO SKIPI WORLD🔴"
+    }
+  },
+  "panel": "1580954697303326824",
+  "panel_huella": "En directo ahora · 1**[Skain](https://twitch.tv/skain)** · [345/365]🔴SHORT STREAM🔴HACEMOS LOS DAILYS🔴UN POQUITO DE E… · <t:1796999189:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-11T10:10:30Z"
 }
