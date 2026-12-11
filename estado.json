@@ -1,17 +1,6 @@
 {
-  "directos": {
-    "kakytronco": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0e9e315-bcf2-4786-953c-3f9283daa891-profile_image-300x300.png",
-      "inicio": "2026-12-10T20:57:42Z",
-      "juego": "Minecraft",
-      "login": "kakytronco",
-      "mensaje": "1580690522924646401",
-      "stream": "318622178788",
-      "titulo": "🔴 EliteCraft4 🔴- DIA 14376... ES NAVIDAD EN ELITE toca arbolito, nieve, regalos, arbolito y nieve"
-    }
-  },
+  "directos": {},
   "panel": "1580690528146563123",
-  "panel_huella": "En directo ahora · 1**[Kakytron](https://twitch.tv/kakytronco)** · 🔴 EliteCraft4 🔴- DIA 14376... ES NAVIDAD EN ELITE toca ar… · <t:1796936262:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-10T20:07:45Z"
 }
