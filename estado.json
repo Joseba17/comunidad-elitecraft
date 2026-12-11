@@ -1,27 +1,6 @@
 {
-  "directos": {
-    "conterstine": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
-      "inicio": "2026-12-11T01:09:44Z",
-      "juego": "The Game Awards",
-      "login": "conterstine",
-      "mensaje": "1580754943701155946",
-      "stream": "320223049175",
-      "titulo": "Elite mientras vemos los game awards"
-    },
-    "shadoune666": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2b4e3fa-f82b-4d1b-9731-1b48c1bc59ec-profile_image-300x300.png",
-      "inicio": "2026-12-11T02:00:31Z",
-      "juego": "Minecraft",
-      "login": "shadoune666",
-      "mensaje": "1580766972105334966",
-      "stream": "318064714871",
-      "titulo": "Elitecraft 4! Terminando la Granja de TNT"
-    }
-  },
+  "directos": {},
   "panel": "1580766975359983680",
-  "panel_huella": "En directo ahora · 2**[Conterstine](https://twitch.tv/conterstine)** · Elite mientras vemos los game awards · <t:1796951384:R>\n**[Shadoune666](https://twitch.tv/shadoune666)** · Elitecraft 4! Terminando la Granja de TNT · <t:1796954431:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-10T20:07:45Z"
 }
