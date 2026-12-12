@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1581043473828675745",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-11T17:02:55Z"
+  "directos": {
+    "suwie": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/856e7365-ed54-4f26-ac7e-ef78fa71f258-profile_image-300x300.png",
+      "inicio": "2026-12-12T11:51:36Z",
+      "juego": "Minecraft",
+      "login": "suwie",
+      "mensaje": "1581277808561229877",
+      "stream": "319747653238",
+      "titulo": "BUEN DIA MI GENTE, HORA DE CHAMBEO | #ELITECRAFT4"
+    }
+  },
+  "panel": "1581277822788313099",
+  "panel_huella": "En directo ahora · 1**[Suwie](https://twitch.tv/suwie)** · BUEN DIA MI GENTE, HORA DE CHAMBEO | #ELITECRAFT4 · <t:1797076296:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-12T11:53:28Z"
 }
