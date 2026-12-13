@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1581651540194758697",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "kaumaru102": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/816f47c2-f4dd-4c92-88d4-63f25c26eb5a-profile_image-300x300.png",
+      "inicio": "2026-12-13T17:17:33Z",
+      "juego": "Minecraft",
+      "login": "kaumaru102",
+      "mensaje": "1581721935539339356",
+      "stream": "318650984548",
+      "titulo": "EliteCraft 4: Save the Server 13/12/26. Granja de bambú"
+    }
+  },
+  "panel": "1581721946029170699",
+  "panel_huella": "En directo ahora · 1**[Kaumaru](https://twitch.tv/kaumaru102)** · EliteCraft 4: Save the Server 13/12/26. Granja de bambú · <t:1797182253:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-13T12:25:45Z"
 }
