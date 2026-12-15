@@ -1,15 +1,5 @@
 {
   "directos": {
-    "esvandal": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe9209d-9b32-4465-b735-4443764827e4-profile_image-300x300.png",
-      "inicio": "2026-12-15T02:56:01Z",
-      "juego": "Minecraft",
-      "login": "esvandal",
-      "mensaje": "1582230215785189540",
-      "stream": "318609052642",
-      "titulo": "🛑Elitecraft 4 - Día 14 - Volviendo a Elitecraft después de mil años de edición. También veremos recap"
-    },
     "suwie": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/856e7365-ed54-4f26-ac7e-ef78fa71f258-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1582230218632863786",
-  "panel_huella": "En directo ahora · 2**[Suwie](https://twitch.tv/suwie)** · DIA BANGER EN ELITE | #EliteCraft4 | !redes !discord !suw… · <t:1797292115:R>\n**[EsVandal](https://twitch.tv/esvandal)** · 🛑Elitecraft 4 - Día 14 - Volviendo a Elitecraft después d… · <t:1797303361:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Suwie](https://twitch.tv/suwie)** · DIA BANGER EN ELITE | #EliteCraft4 | !redes !discord !suw… · <t:1797292115:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-15T01:57:16Z"
 }
