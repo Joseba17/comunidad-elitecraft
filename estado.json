@@ -1,7 +1,7 @@
 {
   "directos": {
     "alkapone": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/6dd5bc1f-b226-494d-a3ff-6bba55f1ab24-profile_image-300x300.png",
       "inicio": "2026-12-15T21:28:57Z",
       "juego": "Minecraft",
@@ -9,16 +9,6 @@
       "mensaje": "1582509958606364684",
       "stream": "318099198199",
       "titulo": "EliteCraft 4 | Martes de Elite | Mas tarde Big Walk en al Verde"
-    },
-    "esvandal": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe9209d-9b32-4465-b735-4443764827e4-profile_image-300x300.png",
-      "inicio": "2026-12-15T19:03:00Z",
-      "juego": "Minecraft",
-      "login": "esvandal",
-      "mensaje": "1582473571400425473",
-      "stream": "318670760931",
-      "titulo": "🛑Elitecraft 4 - Día 15 - Apareciendo en el último momento del martes de Elite."
     },
     "marinaifx": {
       "fallos": 0,
@@ -32,6 +22,6 @@
     }
   },
   "panel": "1582517288861573212",
-  "panel_huella": "En directo ahora · 3**[EsVandal](https://twitch.tv/esvandal)** · 🛑Elitecraft 4 - Día 15 - Apareciendo en el último momento… · <t:1797361380:R>\n**[MarinaIFX](https://twitch.tv/marinaifx)** · charla y minecraft ! · <t:1797361524:R>\n**[ALKAPONE](https://twitch.tv/alkapone)** · EliteCraft 4 | Martes de Elite | Mas tarde Big Walk en al… · <t:1797370137:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 2**[MarinaIFX](https://twitch.tv/marinaifx)** · charla y minecraft ! · <t:1797361524:R>\n**[ALKAPONE](https://twitch.tv/alkapone)** · EliteCraft 4 | Martes de Elite | Mas tarde Big Walk en al… · <t:1797370137:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-15T21:29:35Z"
 }
