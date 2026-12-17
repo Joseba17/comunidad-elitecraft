@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1582875609586212995",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "directos": {
+    "javicubito_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/af3c4188-32de-4bb6-a331-fd6c5369efb8-profile_image-300x300.png",
+      "inicio": "2026-12-17T02:40:41Z",
+      "juego": "Minecraft",
+      "login": "javicubito_",
+      "mensaje": "1582950779214364673",
+      "stream": "321938652640",
+      "titulo": "Animando dentro de Minecraft Chill"
+    }
+  },
+  "panel": "1582950781320171542",
+  "panel_huella": "En directo ahora · 1**[JaviCubito](https://twitch.tv/javicubito_)** · Animando dentro de Minecraft Chill · <t:1797475241:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-16T21:36:06Z"
 }
