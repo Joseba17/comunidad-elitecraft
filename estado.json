@@ -1,5 +1,15 @@
 {
   "directos": {
+    "conterstine": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
+      "inicio": "2026-12-17T19:15:09Z",
+      "juego": "Minecraft",
+      "login": "conterstine",
+      "mensaje": "1583201362684940311",
+      "stream": "320302977111",
+      "titulo": "HACEMOS LA TIENDA DE ELITE"
+    },
     "kaumaru102": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/816f47c2-f4dd-4c92-88d4-63f25c26eb5a-profile_image-300x300.png",
@@ -31,7 +41,7 @@
       "titulo": "HACIENDO LA MEJOR TIENDA DE DISCOS DE TODO ELITECRAFT | !sorteo !video"
     },
     "perxitaa": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/6213a284-c133-41cf-ad99-ebef738eb550-profile_image-300x300.png",
       "inicio": "2026-12-17T17:47:41Z",
       "juego": "Minecraft",
@@ -71,7 +81,7 @@
       "titulo": "CONSTRUYENDO MI TIENDA | #EliteCraft4 | !redes !discord !base"
     }
   },
-  "panel": "1583193990231097440",
-  "panel_huella": "En directo ahora · 7**[MrCarlosnoob](https://twitch.tv/mrcarlosn00b)** · HACIENDO LA MEJOR TIENDA DE DISCOS DE TODO ELITECRAFT | !… · <t:1797519547:R>\n**[MenosTrece](https://twitch.tv/menostrece)** · ⛏️ Toca montar la tienda :O ⛏️ || ELITECRAFT 4 · <t:1797520051:R>\n**[Rawita](https://twitch.tv/rawita_)** · 🌱 ELITECRAFT 4 #23 TERMINAMOS NUESTRA TIENDA🌱💗|| !redes !… · <t:1797524751:R>\n**[Suwie](https://twitch.tv/suwie)** · CONSTRUYENDO MI TIENDA | #EliteCraft4 | !redes !discord !… · <t:1797525391:R>\n**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es Elitecraft4 | lugar do items · <t:1797526872:R>\n**[Kaumaru](https://twitch.tv/kaumaru102)** · EliteCraft 4: Save the Server 17/12/26. las cloacas de El… · <t:1797529082:R>\n**[Perxitaa](https://twitch.tv/perxitaa)** · VIDEO VOLKACIO y MONTAMOS el ARBOL!!! · <t:1797529661:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1583201367810506814",
+  "panel_huella": "En directo ahora · 8**[MrCarlosnoob](https://twitch.tv/mrcarlosn00b)** · HACIENDO LA MEJOR TIENDA DE DISCOS DE TODO ELITECRAFT | !… · <t:1797519547:R>\n**[MenosTrece](https://twitch.tv/menostrece)** · ⛏️ Toca montar la tienda :O ⛏️ || ELITECRAFT 4 · <t:1797520051:R>\n**[Rawita](https://twitch.tv/rawita_)** · 🌱 ELITECRAFT 4 #23 TERMINAMOS NUESTRA TIENDA🌱💗|| !redes !… · <t:1797524751:R>\n**[Suwie](https://twitch.tv/suwie)** · CONSTRUYENDO MI TIENDA | #EliteCraft4 | !redes !discord !… · <t:1797525391:R>\n**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es Elitecraft4 | lugar do items · <t:1797526872:R>\n**[Kaumaru](https://twitch.tv/kaumaru102)** · EliteCraft 4: Save the Server 17/12/26. las cloacas de El… · <t:1797529082:R>\n**[Perxitaa](https://twitch.tv/perxitaa)** · VIDEO VOLKACIO y MONTAMOS el ARBOL!!! · <t:1797529661:R>\n**[Conterstine](https://twitch.tv/conterstine)** · HACEMOS LA TIENDA DE ELITE · <t:1797534909:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-17T18:47:40Z"
 }
