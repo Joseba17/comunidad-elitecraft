@@ -1,17 +1,6 @@
 {
-  "directos": {
-    "sramilcar": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/83738992-1ea1-4f40-83d3-4795e2d2ad15-profile_image-300x300.png",
-      "inicio": "2026-12-18T00:58:00Z",
-      "juego": "Just Chatting",
-      "login": "sramilcar",
-      "mensaje": "1583287850160619582",
-      "stream": "319948767604",
-      "titulo": "LATE NIGHT VENI A CHARLAR UN RATO DESPUES ELITECRAFT"
-    }
-  },
+  "directos": {},
   "panel": "1583287854094749947",
-  "panel_huella": "En directo ahora · 1**[SrAmilcar](https://twitch.tv/sramilcar)** · LATE NIGHT VENI A CHARLAR UN RATO DESPUES ELITECRAFT · <t:1797555480:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-18T01:00:39Z"
 }
