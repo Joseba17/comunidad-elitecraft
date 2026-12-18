@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1583287854094749947",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-18T01:00:39Z"
+  "directos": {
+    "skain": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4c31d46-9ee9-4ac6-82af-3b47befb1693-profile_image-300x300.png",
+      "inicio": "2026-12-18T11:00:31Z",
+      "juego": "Minecraft",
+      "login": "skain",
+      "mensaje": "1583450147415924827",
+      "stream": "318692879843",
+      "titulo": "[352/365]🔴BUENOS DÍAS🔴RECTA FINAL DEL AÑO🔴VIVA LA VIDA🔴"
+    }
+  },
+  "panel": "1583450152436240485",
+  "panel_huella": "En directo ahora · 1**[Skain](https://twitch.tv/skain)** · [352/365]🔴BUENOS DÍAS🔴RECTA FINAL DEL AÑO🔴VIVA LA VIDA🔴 · <t:1797591631:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-18T11:45:34Z"
 }
