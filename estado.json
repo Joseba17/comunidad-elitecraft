@@ -1,5 +1,15 @@
 {
   "directos": {
+    "javicubito_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/af3c4188-32de-4bb6-a331-fd6c5369efb8-profile_image-300x300.png",
+      "inicio": "2026-12-19T19:47:02Z",
+      "juego": "Minecraft",
+      "login": "javicubito_",
+      "mensaje": "1583934221192401058",
+      "stream": "321739408220",
+      "titulo": "Ep. 15 de EliteCraft 4 - Terminando la tienda"
+    },
     "kaumaru102": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/816f47c2-f4dd-4c92-88d4-63f25c26eb5a-profile_image-300x300.png",
@@ -34,14 +44,24 @@
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/856e7365-ed54-4f26-ac7e-ef78fa71f258-profile_image-300x300.png",
       "inicio": "2026-12-19T17:25:33Z",
-      "juego": "Minecraft",
+      "juego": "ROBLOX",
       "login": "suwie",
       "mensaje": "1583898610305728544",
       "stream": "319913971061",
       "titulo": "TERMINANDO MI TIENDA SI NO ME MATAN | ELITECRAFT 4 | !redes"
+    },
+    "vickypalami": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/fd9bf69a-913f-4040-927e-cbdb21f40bd2-profile_image-300x300.png",
+      "inicio": "2026-12-19T19:46:54Z",
+      "juego": "Just Chatting",
+      "login": "vickypalami",
+      "mensaje": "1583934218785001484",
+      "stream": "318910278616",
+      "titulo": "ELITECRAFT AHORA SI TERMINAMOS LA TIENDA DE VIDRIO"
     }
   },
-  "panel": "1583906998427058228",
-  "panel_huella": "En directo ahora · 4**[MrCarlosnoob](https://twitch.tv/mrcarlosn00b)** · STREAM DE URGENCIA, NECESITO STOCK | !sorteo !video · <t:1797698115:R>\n**[Suwie](https://twitch.tv/suwie)** · TERMINANDO MI TIENDA SI NO ME MATAN | ELITECRAFT 4 | !redes · <t:1797701133:R>\n**[LiliCross](https://twitch.tv/lilicross)** · ELITECRAFT 4 | De chilleo con la tienda | !redes ✔️ INFO:… · <t:1797701263:R>\n**[Kaumaru](https://twitch.tv/kaumaru102)** · EliteCraft 4: Save the Server 19/12/26. bajo del mar. · <t:1797701618:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1583934226267513006",
+  "panel_huella": "En directo ahora · 6**[MrCarlosnoob](https://twitch.tv/mrcarlosn00b)** · STREAM DE URGENCIA, NECESITO STOCK | !sorteo !video · <t:1797698115:R>\n**[Suwie](https://twitch.tv/suwie)** · TERMINANDO MI TIENDA SI NO ME MATAN | ELITECRAFT 4 | !redes · <t:1797701133:R>\n**[LiliCross](https://twitch.tv/lilicross)** · ELITECRAFT 4 | De chilleo con la tienda | !redes ✔️ INFO:… · <t:1797701263:R>\n**[Kaumaru](https://twitch.tv/kaumaru102)** · EliteCraft 4: Save the Server 19/12/26. bajo del mar. · <t:1797701618:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT AHORA SI TERMINAMOS LA TIENDA DE VIDRIO · <t:1797709614:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Ep. 15 de EliteCraft 4 - Terminando la tienda · <t:1797709622:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-19T16:05:57Z"
 }
