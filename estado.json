@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1583659288050794557",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-19T01:36:35Z"
+  "directos": {
+    "luh": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/22e69d04-996e-419b-a83d-412fb7abe9ed-profile_image-300x300.png",
+      "inicio": "2026-12-19T08:36:36Z",
+      "juego": "Minecraft",
+      "login": "luh",
+      "mensaje": "1583765342361096234",
+      "stream": "316350551890",
+      "titulo": "Buenos días! Segundo día de EliteCraft :D"
+    }
+  },
+  "panel": "1583765352641335408",
+  "panel_huella": "En directo ahora · 1**[Luh](https://twitch.tv/luh)** · Buenos días! Segundo día de EliteCraft :D · <t:1797669396:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-19T08:38:02Z"
 }
