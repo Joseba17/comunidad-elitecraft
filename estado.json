@@ -1,15 +1,5 @@
 {
   "directos": {
-    "luh": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/22e69d04-996e-419b-a83d-412fb7abe9ed-profile_image-300x300.png",
-      "inicio": "2026-12-19T08:36:36Z",
-      "juego": "Minecraft",
-      "login": "luh",
-      "mensaje": "1583765342361096234",
-      "stream": "316350551890",
-      "titulo": "Buenos días! Segundo día de EliteCraft :D"
-    },
     "skain": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4c31d46-9ee9-4ac6-82af-3b47befb1693-profile_image-300x300.png",
@@ -22,6 +12,6 @@
     }
   },
   "panel": "1583801565561753723",
-  "panel_huella": "En directo ahora · 2**[Luh](https://twitch.tv/luh)** · Buenos días! Segundo día de EliteCraft :D · <t:1797669396:R>\n**[Skain](https://twitch.tv/skain)** · [353/365]🔴FELIZ SÁBADO CHARLA Y ELITECRAFT🔴VIVA LA VIDA🔴R… · <t:1797678022:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 1**[Skain](https://twitch.tv/skain)** · [353/365]🔴FELIZ SÁBADO CHARLA Y ELITECRAFT🔴VIVA LA VIDA🔴R… · <t:1797678022:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-19T08:38:02Z"
 }
