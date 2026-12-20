@@ -1,15 +1,5 @@
 {
   "directos": {
-    "alkapone": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/6dd5bc1f-b226-494d-a3ff-6bba55f1ab24-profile_image-300x300.png",
-      "inicio": "2026-12-19T23:24:42Z",
-      "juego": "Minecraft",
-      "login": "alkapone",
-      "mensaje": "1583989217200177274",
-      "stream": "322940201819",
-      "titulo": "EliteCraft 4 | Terminando la Tienda que nos regaña el jefe"
-    },
     "shadoune666": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2b4e3fa-f82b-4d1b-9731-1b48c1bc59ec-profile_image-300x300.png",
@@ -32,6 +22,6 @@
     }
   },
   "panel": "1584029768284897281",
-  "panel_huella": "En directo ahora · 3**[ALKAPONE](https://twitch.tv/alkapone)** · EliteCraft 4 | Terminando la Tienda que nos regaña el jefe · <t:1797722682:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT AHORA SI TERMINAMOS LA TIENDA DE VIDRIO · <t:1797727053:R>\n**[Shadoune666](https://twitch.tv/shadoune666)** · Tienda de Elitecraft 4!! Hoy SI la termino · <t:1797732360:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 2**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT AHORA SI TERMINAMOS LA TIENDA DE VIDRIO · <t:1797727053:R>\n**[Shadoune666](https://twitch.tv/shadoune666)** · Tienda de Elitecraft 4!! Hoy SI la termino · <t:1797732360:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-19T23:27:38Z"
 }
