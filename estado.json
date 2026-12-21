@@ -1,17 +1,17 @@
 {
   "directos": {
     "esvandal": {
-      "fallos": 1,
+      "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe9209d-9b32-4465-b735-4443764827e4-profile_image-300x300.png",
-      "inicio": "2026-12-20T20:28:32Z",
+      "inicio": "2026-12-21T00:03:45Z",
       "juego": "Minecraft",
       "login": "esvandal",
-      "mensaje": "1584310902344388759",
-      "stream": "318664535906",
+      "mensaje": "1584364278599647334",
+      "stream": "318719024996",
       "titulo": "🛑Elitecraft 4 - Día 17 - Terminando la tienda me quedan horas antes de que explote el servidor"
     },
     "killercreeper55_": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/b6ef4b7d-2ac7-4f79-af59-2389a822767d-profile_image-300x300.png",
       "inicio": "2026-12-20T19:37:16Z",
       "juego": "Minecraft",
@@ -41,7 +41,7 @@
       "titulo": "[354/365]🔴FELIZ DOMINGO NOCHE🔴VIVA LA VIDA🔴ELITECRAFT SOY ADICTO A MINECRAFT🔴"
     }
   },
-  "panel": "1584315056542191617",
-  "panel_huella": "En directo ahora · 4**[Silithur](https://twitch.tv/silithur)** · Termino cosas en Elitecraft y vamos viendo · <t:1797794450:R>\n**[KillerCreeper55](https://twitch.tv/killercreeper55_)** · Elitecraft4 DÍA 20 | Tienda de Elite. Podéis donar a Jueg… · <t:1797795436:R>\n**[EsVandal](https://twitch.tv/esvandal)** · 🛑Elitecraft 4 - Día 17 - Terminando la tienda me quedan h… · <t:1797798512:R>\n**[Skain](https://twitch.tv/skain)** · [354/365]🔴FELIZ DOMINGO NOCHE🔴VIVA LA VIDA🔴ELITECRAFT SOY… · <t:1797800444:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1584364281288327230",
+  "panel_huella": "En directo ahora · 4**[Silithur](https://twitch.tv/silithur)** · Termino cosas en Elitecraft y vamos viendo · <t:1797794450:R>\n**[KillerCreeper55](https://twitch.tv/killercreeper55_)** · Elitecraft4 DÍA 20 | Tienda de Elite. Podéis donar a Jueg… · <t:1797795436:R>\n**[Skain](https://twitch.tv/skain)** · [354/365]🔴FELIZ DOMINGO NOCHE🔴VIVA LA VIDA🔴ELITECRAFT SOY… · <t:1797800444:R>\n**[EsVandal](https://twitch.tv/esvandal)** · 🛑Elitecraft 4 - Día 17 - Terminando la tienda me quedan h… · <t:1797811425:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-20T19:23:19Z"
 }
