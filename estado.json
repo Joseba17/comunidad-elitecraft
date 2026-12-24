@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1585434348184928342",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-23T23:10:03Z"
+  "directos": {
+    "paracetamor": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/7e9a5a98-c17e-4d6b-8034-7a4e0d612721-profile_image-300x300.png",
+      "inicio": "2026-12-24T12:46:28Z",
+      "juego": "Just Chatting",
+      "login": "paracetamor",
+      "mensaje": "1585640593483243531",
+      "stream": "318702318946",
+      "titulo": "Feliz Navidad no se qué - Charlita y Elitecraft 4, ya acabé el Secret Santa ⭐"
+    }
+  },
+  "panel": "1585640597333614653",
+  "panel_huella": "En directo ahora · 1**[Paracetamor](https://twitch.tv/paracetamor)** · Feliz Navidad no se qué - Charlita y Elitecraft 4, ya aca… · <t:1798116388:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-24T12:49:37Z"
 }
