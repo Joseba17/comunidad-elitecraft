@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1585686080420712490",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-24T12:49:37Z"
+  "directos": {
+    "javicubito_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/af3c4188-32de-4bb6-a331-fd6c5369efb8-profile_image-300x300.png",
+      "inicio": "2026-12-25T08:25:41Z",
+      "juego": "Minecraft",
+      "login": "javicubito_",
+      "mensaje": "1585936683784867910",
+      "stream": "322050406752",
+      "titulo": "Ep. 16 de EliteCraft 4 - Martes de elite"
+    }
+  },
+  "panel": "1585936693221924875",
+  "panel_huella": "En directo ahora · 1**[JaviCubito](https://twitch.tv/javicubito_)** · Ep. 16 de EliteCraft 4 - Martes de elite · <t:1798187141:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-25T08:26:10Z"
 }
