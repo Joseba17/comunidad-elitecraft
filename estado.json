@@ -1,15 +1,5 @@
 {
   "directos": {
-    "sramilcar": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/83738992-1ea1-4f40-83d3-4795e2d2ad15-profile_image-300x300.png",
-      "inicio": "2026-12-26T00:10:26Z",
-      "juego": "Max Payne",
-      "login": "sramilcar",
-      "mensaje": "1586175025462116373",
-      "stream": "319965747573",
-      "titulo": "FELIZ NAVIDAD CHARLA ANECDOTA ELITECRAFT"
-    },
     "suwie": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/856e7365-ed54-4f26-ac7e-ef78fa71f258-profile_image-300x300.png",
@@ -21,7 +11,7 @@
       "titulo": "no me puedo dormir"
     },
     "vickypalami": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/fd9bf69a-913f-4040-927e-cbdb21f40bd2-profile_image-300x300.png",
       "inicio": "2026-12-25T20:50:25Z",
       "juego": "Just Chatting",
@@ -32,6 +22,6 @@
     }
   },
   "panel": "1586219864039620781",
-  "panel_huella": "En directo ahora · 3**[Vickypalami](https://twitch.tv/vickypalami)** · FELIZ NAVIDAD! VEMOS MI SECRET SANTA EN ELITECRAFT 🎅🎄❄️🎁 · <t:1798231825:R>\n**[SrAmilcar](https://twitch.tv/sramilcar)** · FELIZ NAVIDAD CHARLA ANECDOTA ELITECRAFT · <t:1798243826:R>\n**[Suwie](https://twitch.tv/suwie)** · no me puedo dormir · <t:1798254530:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 2**[Vickypalami](https://twitch.tv/vickypalami)** · FELIZ NAVIDAD! VEMOS MI SECRET SANTA EN ELITECRAFT 🎅🎄❄️🎁 · <t:1798231825:R>\n**[Suwie](https://twitch.tv/suwie)** · no me puedo dormir · <t:1798254530:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-25T22:15:32Z"
 }
