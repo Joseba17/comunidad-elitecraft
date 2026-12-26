@@ -1,7 +1,7 @@
 {
   "directos": {
     "conterstine": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
       "inicio": "2026-12-25T20:15:24Z",
       "juego": "Minecraft",
@@ -9,6 +9,16 @@
       "mensaje": "1586125829589696636",
       "stream": "322055074144",
       "titulo": "VEMOS LOS SECRET SANTA EN ELITE Y REGALAMOS MUCHOS MINECRAFTS"
+    },
+    "javicubito_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/af3c4188-32de-4bb6-a331-fd6c5369efb8-profile_image-300x300.png",
+      "inicio": "2026-12-26T01:31:04Z",
+      "juego": "",
+      "login": "javicubito_",
+      "mensaje": "1586195843294298145",
+      "stream": "321761816158",
+      "titulo": "Ep. 17 de EliteCraft 4 - Reaccionando a mi secret santa | Hoy es mi cumpleaños tambien jeje"
     },
     "sramilcar": {
       "fallos": 0,
@@ -41,7 +51,7 @@
       "titulo": "FELIZ NAVIDAD! VEMOS MI SECRET SANTA EN ELITECRAFT 🎅🎄❄️🎁"
     }
   },
-  "panel": "1586184152733188261",
-  "panel_huella": "En directo ahora · 4**[Conterstine](https://twitch.tv/conterstine)** · VEMOS LOS SECRET SANTA EN ELITE Y REGALAMOS MUCHOS MINECR… · <t:1798229724:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · FELIZ NAVIDAD! VEMOS MI SECRET SANTA EN ELITECRAFT 🎅🎄❄️🎁 · <t:1798231825:R>\n**[Ander](https://twitch.tv/tvander)** · 🤠 STREAM NAVIDEÑO - Habitación de virgen (la de siempre) · <t:1798236479:R>\n**[SrAmilcar](https://twitch.tv/sramilcar)** · FELIZ NAVIDAD CHARLA ANECDOTA ELITECRAFT · <t:1798243826:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1586195846423388384",
+  "panel_huella": "En directo ahora · 5**[Conterstine](https://twitch.tv/conterstine)** · VEMOS LOS SECRET SANTA EN ELITE Y REGALAMOS MUCHOS MINECR… · <t:1798229724:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · FELIZ NAVIDAD! VEMOS MI SECRET SANTA EN ELITECRAFT 🎅🎄❄️🎁 · <t:1798231825:R>\n**[Ander](https://twitch.tv/tvander)** · 🤠 STREAM NAVIDEÑO - Habitación de virgen (la de siempre) · <t:1798236479:R>\n**[SrAmilcar](https://twitch.tv/sramilcar)** · FELIZ NAVIDAD CHARLA ANECDOTA ELITECRAFT · <t:1798243826:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Ep. 17 de EliteCraft 4 - Reaccionando a mi secret santa |… · <t:1798248664:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-25T22:15:32Z"
 }
