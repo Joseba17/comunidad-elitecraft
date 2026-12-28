@@ -1,5 +1,15 @@
 {
   "directos": {
+    "conterstine": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
+      "inicio": "2026-12-28T01:41:12Z",
+      "juego": "Minecraft",
+      "login": "conterstine",
+      "mensaje": "1586922000541163647",
+      "stream": "318976104152",
+      "titulo": "SEGUIMOS CHAMBEANDO"
+    },
     "esvandal": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fe9209d-9b32-4465-b735-4443764827e4-profile_image-300x300.png",
@@ -21,7 +31,7 @@
       "titulo": "ELITECRAFT UN RATO, JUGAMOS DINAMICA DEL FURRO Y GTA"
     }
   },
-  "panel": "1586894107480170547",
-  "panel_huella": "En directo ahora · 2**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT UN RATO, JUGAMOS DINAMICA DEL FURRO Y GTA · <t:1798403822:R>\n**[EsVandal](https://twitch.tv/esvandal)** · Elitecraft 4 viendo mi Secret Santa y  luego pegglin · <t:1798415241:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1586922005637103617",
+  "panel_huella": "En directo ahora · 3**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT UN RATO, JUGAMOS DINAMICA DEL FURRO Y GTA · <t:1798403822:R>\n**[EsVandal](https://twitch.tv/esvandal)** · Elitecraft 4 viendo mi Secret Santa y  luego pegglin · <t:1798415241:R>\n**[Conterstine](https://twitch.tv/conterstine)** · SEGUIMOS CHAMBEANDO · <t:1798422072:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-27T20:40:21Z"
 }
