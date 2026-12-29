@@ -1,7 +1,7 @@
 {
   "directos": {
     "conterstine": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
       "inicio": "2026-12-28T22:33:17Z",
       "juego": "Minecraft",
@@ -9,16 +9,6 @@
       "mensaje": "1587241050982977557",
       "stream": "322099065696",
       "titulo": "APLANAMOS 100K BLOQUES MIENTRAS RESPONDO PREGUNTAS"
-    },
-    "maryblog": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/78c16fcc-ce7b-4e90-b2d9-8cc0667f0326-profile_image-300x300.png",
-      "inicio": "2026-12-28T19:59:53Z",
-      "juego": "Minecraft",
-      "login": "maryblog",
-      "mensaje": "1587199135352627486",
-      "stream": "321866934364",
-      "titulo": "🌸 ELITECRAFT4 - DÍA 47 🌸 CONSTRUIMOS MANSIÓN Y PRECIOS EN LA TIENDA 🌸 !elitecraft !e comandos 🌸 || ZINGS: OFF CARTAS: OFF"
     },
     "nuvia_ouo": {
       "fallos": 0,
@@ -31,7 +21,7 @@
       "titulo": "VIENDO MI REGALO DE SECRET SANTA EN ELITECRAFT UWU Y TERMINANDO ALGUNAS COSITAS"
     },
     "pirutastic": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/43652e01-d77d-46d5-b755-460c48f4c427-profile_image-300x300.png",
       "inicio": "2026-12-28T18:05:21Z",
       "juego": "Minecraft",
@@ -41,7 +31,7 @@
       "titulo": "☢️ LUNES PRIME ☢️ ELITECRAFT ☢️ DÍA 43 ☢️ JUGAMOS CON AMIGOS ☢️ 4 DÍAS PARA FIN DE AÑO ☢️"
     },
     "vickypalami": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/fd9bf69a-913f-4040-927e-cbdb21f40bd2-profile_image-300x300.png",
       "inicio": "2026-12-28T22:31:47Z",
       "juego": "Minecraft",
@@ -52,6 +42,6 @@
     }
   },
   "panel": "1587241053767860245",
-  "panel_huella": "En directo ahora · 5**[Pirutastic](https://twitch.tv/pirutastic)** · ☢️ LUNES PRIME ☢️ ELITECRAFT ☢️ DÍA 43 ☢️ JUGAMOS CON AMI… · <t:1798481121:R>\n**[MaryBlog](https://twitch.tv/maryblog)** · 🌸 ELITECRAFT4 - DÍA 47 🌸 CONSTRUIMOS MANSIÓN Y PRECIOS EN… · <t:1798487993:R>\n**[Nuvia](https://twitch.tv/nuvia_ouo)** · VIENDO MI REGALO DE SECRET SANTA EN ELITECRAFT UWU Y TERM… · <t:1798494920:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT SIENDO HARRY POTTER (Me rasguñaron la frente),… · <t:1798497107:R>\n**[Conterstine](https://twitch.tv/conterstine)** · APLANAMOS 100K BLOQUES MIENTRAS RESPONDO PREGUNTAS · <t:1798497197:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 4**[Pirutastic](https://twitch.tv/pirutastic)** · ☢️ LUNES PRIME ☢️ ELITECRAFT ☢️ DÍA 43 ☢️ JUGAMOS CON AMI… · <t:1798481121:R>\n**[Nuvia](https://twitch.tv/nuvia_ouo)** · VIENDO MI REGALO DE SECRET SANTA EN ELITECRAFT UWU Y TERM… · <t:1798494920:R>\n**[Vickypalami](https://twitch.tv/vickypalami)** · ELITECRAFT SIENDO HARRY POTTER (Me rasguñaron la frente),… · <t:1798497107:R>\n**[Conterstine](https://twitch.tv/conterstine)** · APLANAMOS 100K BLOQUES MIENTRAS RESPONDO PREGUNTAS · <t:1798497197:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-28T18:07:12Z"
 }
