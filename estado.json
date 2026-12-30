@@ -11,7 +11,7 @@
       "titulo": "Consiguiendo las capas de minecraft"
     },
     "nuvia_ouo": {
-      "fallos": 0,
+      "fallos": 1,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/346afd36-7213-45cd-9f54-80fff49bd6a8-profile_image-300x300.png",
       "inicio": "2026-12-29T23:12:08Z",
       "juego": "Minecraft",
@@ -19,9 +19,19 @@
       "mensaje": "1587609799258935317",
       "stream": "319818821095",
       "titulo": "Minecraft, pero muero de formas horribles"
+    },
+    "pirutastic": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/43652e01-d77d-46d5-b755-460c48f4c427-profile_image-300x300.png",
+      "inicio": "2026-12-30T01:58:40Z",
+      "juego": "Minecraft",
+      "login": "pirutastic",
+      "mensaje": "1587651793213460764",
+      "stream": "320000233845",
+      "titulo": "🔥 HABLANDO DE TODO 🔥 ELITECRAFT 🔥 LATE NIGHT CON PIRU 🔥 VENÍ A CHARLAR 🔥"
     }
   },
-  "panel": "1587642741637120041",
-  "panel_huella": "En directo ahora · 2**[Nuvia](https://twitch.tv/nuvia_ouo)** · Minecraft, pero muero de formas horribles · <t:1798585928:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Consiguiendo las capas de minecraft · <t:1798593756:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel": "1587651795348619408",
+  "panel_huella": "En directo ahora · 3**[Nuvia](https://twitch.tv/nuvia_ouo)** · Minecraft, pero muero de formas horribles · <t:1798585928:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Consiguiendo las capas de minecraft · <t:1798593756:R>\n**[Pirutastic](https://twitch.tv/pirutastic)** · 🔥 HABLANDO DE TODO 🔥 ELITECRAFT 🔥 LATE NIGHT CON PIRU 🔥 V… · <t:1798595920:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-30T01:25:24Z"
 }
