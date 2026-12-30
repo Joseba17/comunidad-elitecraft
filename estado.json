@@ -1,5 +1,15 @@
 {
   "directos": {
+    "javicubito_": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/af3c4188-32de-4bb6-a331-fd6c5369efb8-profile_image-300x300.png",
+      "inicio": "2026-12-30T01:22:36Z",
+      "juego": "Minecraft",
+      "login": "javicubito_",
+      "mensaje": "1587642734867382313",
+      "stream": "321820010334",
+      "titulo": "Consiguiendo las capas de minecraft"
+    },
     "nuvia_ouo": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/346afd36-7213-45cd-9f54-80fff49bd6a8-profile_image-300x300.png",
@@ -11,7 +21,7 @@
       "titulo": "TERMINANDO COSAS EN ELITECRAFT"
     }
   },
-  "panel": "1587609802178044079",
-  "panel_huella": "En directo ahora · 1**[Nuvia](https://twitch.tv/nuvia_ouo)** · TERMINANDO COSAS EN ELITECRAFT · <t:1798585928:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2026-12-29T19:12:43Z"
+  "panel": "1587642741637120041",
+  "panel_huella": "En directo ahora · 2**[Nuvia](https://twitch.tv/nuvia_ouo)** · TERMINANDO COSAS EN ELITECRAFT · <t:1798585928:R>\n**[JaviCubito](https://twitch.tv/javicubito_)** · Consiguiendo las capas de minecraft · <t:1798593756:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2026-12-30T01:25:24Z"
 }
