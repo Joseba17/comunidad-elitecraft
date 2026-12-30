@@ -1,15 +1,5 @@
 {
   "directos": {
-    "conterstine": {
-      "fallos": 1,
-      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8514ff-ddc6-4cf6-af00-a576f8fabb0a-profile_image-300x300.png",
-      "inicio": "2026-12-29T16:54:47Z",
-      "juego": "Minecraft",
-      "login": "conterstine",
-      "mensaje": "1587514827650367559",
-      "stream": "321813439070",
-      "titulo": "MARTES DE ELITECRAFT CUATRO"
-    },
     "nuvia_ouo": {
       "fallos": 0,
       "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/346afd36-7213-45cd-9f54-80fff49bd6a8-profile_image-300x300.png",
@@ -32,6 +22,6 @@
     }
   },
   "panel": "1587609802178044079",
-  "panel_huella": "En directo ahora · 3**[Vickypalami](https://twitch.tv/vickypalami)** · MARTES DE ELITECRAFT · <t:1798562895:R>\n**[Conterstine](https://twitch.tv/conterstine)** · MARTES DE ELITECRAFT CUATRO · <t:1798563287:R>\n**[Nuvia](https://twitch.tv/nuvia_ouo)** · TERMINANDO COSAS EN ELITECRAFT · <t:1798585928:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "panel_huella": "En directo ahora · 2**[Vickypalami](https://twitch.tv/vickypalami)** · MARTES DE ELITECRAFT · <t:1798562895:R>\n**[Nuvia](https://twitch.tv/nuvia_ouo)** · TERMINANDO COSAS EN ELITECRAFT · <t:1798585928:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
   "todos": "2026-12-29T19:12:43Z"
 }
