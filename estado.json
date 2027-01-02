@@ -1,6 +1,17 @@
 {
-  "directos": {},
-  "panel": "1588701145751228479",
-  "panel_huella": "En directo ahoraAhora mismo no hay nadie en directo. Cuando empiece alguien, aparecerá aquí.\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
-  "todos": "2027-01-01T19:04:30Z"
+  "directos": {
+    "soyfelipez360": {
+      "fallos": 0,
+      "foto": "https://static-cdn.jtvnw.net/jtv_user_pictures/soyfelipez360-profile_image-75a6427850e34957-300x300.jpeg",
+      "inicio": "2027-01-02T09:53:18Z",
+      "juego": "Minecraft",
+      "login": "soyfelipez360",
+      "mensaje": "1588857771607068737",
+      "stream": "318787430498",
+      "titulo": "Esto sí es EliteCraft4 | cerramos el círculo del Secret Santa y lo que surja"
+    }
+  },
+  "panel": "1588857782768238743",
+  "panel_huella": "En directo ahora · 1**[Felipez360](https://twitch.tv/soyfelipez360)** · Esto sí es EliteCraft4 | cerramos el círculo del Secret S… · <t:1798883598:R>\n\n🌐 ¿Quieres verlos todos a la vez? Entra en [EliteCraft 4 Info](https://elitecraft-4-info.vercel.app/)",
+  "todos": "2027-01-02T09:53:32Z"
 }
